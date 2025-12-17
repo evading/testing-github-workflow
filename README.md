@@ -2,4 +2,5 @@
 <Major refactor - Commit 0>
 <More refactoring - Commit 1>
 <Adding new feature - Commit 2>
+<Adding new feature part 2 - Commit 3>
 Garbage
